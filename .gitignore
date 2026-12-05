@@ -1,0 +1,12 @@
+# Competition data must not be published (Zindi rules)
+data/raw/*
+!data/raw/README.md
+*.zip
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+models/eval_bundle.joblib
+.DS_Store

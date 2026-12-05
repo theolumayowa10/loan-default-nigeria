@@ -1,0 +1,9 @@
+# Everything needed to retrain, run the notebooks and the tests.
+-r requirements.txt
+xgboost==3.4.1
+imbalanced-learn==0.14.2
+seaborn==0.13.2
+nbformat
+nbconvert
+jupyter
+pytest>=8
