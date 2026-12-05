@@ -1,0 +1,107 @@
+{
+  "confusion_matrix": {
+    "tn": 603,
+    "fp": 81,
+    "fn": 114,
+    "tp": 76
+  },
+  "business_impact": [
+    {
+      "lgd": 0.25,
+      "approve_all_profit": 1714850.4,
+      "model_profit_at_chosen_threshold": 1682975.4,
+      "uplift_at_chosen_threshold": -31875.0,
+      "best_threshold_for_this_lgd": 0.76,
+      "best_profit": 1757850.4,
+      "approval_rate_at_chosen_threshold": 0.8204
+    },
+    {
+      "lgd": 0.5,
+      "approve_all_profit": 1059850.4,
+      "model_profit_at_chosen_threshold": 1245475.4,
+      "uplift_at_chosen_threshold": 185625.0,
+      "best_threshold_for_this_lgd": 0.58,
+      "best_profit": 1258475.4,
+      "approval_rate_at_chosen_threshold": 0.8204
+    },
+    {
+      "lgd": 0.75,
+      "approve_all_profit": 404850.4,
+      "model_profit_at_chosen_threshold": 807975.4,
+      "uplift_at_chosen_threshold": 403125.0,
+      "best_threshold_for_this_lgd": 0.49,
+      "best_profit": 862350.4,
+      "approval_rate_at_chosen_threshold": 0.8204
+    }
+  ],
+  "top_features": {
+    "prev_last3_days_late": 0.1825,
+    "prev_max_days_late": 0.1283,
+    "customer_tenure_days": 0.1275,
+    "prev_overrun_share": 0.1029,
+    "prev_last_days_late": 0.1017,
+    "employment_status_clients": 0.0958,
+    "fee_rate": 0.0937,
+    "prev_last3_late_share": 0.0748,
+    "bank_account_type": 0.0741,
+    "amount_vs_prev_max": 0.0626,
+    "age": 0.062,
+    "prev_late_share": 0.059
+  },
+  "group_audit": [
+    {
+      "attribute": "age_band",
+      "group": "<30",
+      "n": 197,
+      "default_rate": 0.2843,
+      "declined_rate": 0.2234,
+      "recall": 0.4286,
+      "false_decline_rate": 0.1418
+    },
+    {
+      "attribute": "age_band",
+      "group": "30-39",
+      "n": 386,
+      "default_rate": 0.1658,
+      "declined_rate": 0.1606,
+      "recall": 0.3281,
+      "false_decline_rate": 0.1273
+    },
+    {
+      "attribute": "age_band",
+      "group": "40+",
+      "n": 77,
+      "default_rate": 0.1818,
+      "declined_rate": 0.1948,
+      "recall": 0.5,
+      "false_decline_rate": 0.127
+    },
+    {
+      "attribute": "region",
+      "group": "Lagos",
+      "n": 317,
+      "default_rate": 0.1798,
+      "declined_rate": 0.1546,
+      "recall": 0.3333,
+      "false_decline_rate": 0.1154
+    },
+    {
+      "attribute": "region",
+      "group": "Outside Lagos",
+      "n": 343,
+      "default_rate": 0.2245,
+      "declined_rate": 0.2099,
+      "recall": 0.4286,
+      "false_decline_rate": 0.1466
+    },
+    {
+      "attribute": "region",
+      "group": "Unknown",
+      "n": 214,
+      "default_rate": 0.2617,
+      "declined_rate": 0.1682,
+      "recall": 0.4286,
+      "false_decline_rate": 0.0759
+    }
+  ]
+}
