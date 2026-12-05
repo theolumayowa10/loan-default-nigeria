@@ -2,7 +2,7 @@
 
 Predicting which **returning customers of SuperLender**, a real Nigerian digital lender, will fail to repay their next loan on time, and turning those predictions into a **profit-maximising approval policy**. Built on 4,368 real loans plus 18,183 earlier loans of the same customers.
 
-****▶ Live demo:** [mtolu-loan-default.streamlit.app](https://mtolu-loan-default.streamlit.app)
+**▶ Live demo:** [mtolu-loan-default.streamlit.app](https://mtolu-loan-default.streamlit.app)
 
 ![Expected profit vs decision threshold](reports/figures/profit_curve.png)
 
